@@ -1,3 +1,16 @@
+## Check if a number is palindrome or not
+
+
+# n = 1234
+
+# logic 
+# 1234 % 10 and 1234 // 10 => 4 and 123 ( repeat until last number)
+# 4 * 10 + 3 = 43
+# 43 * 10 + 2 = 432
+# 432 * 10 + 1 = 4321
+# 1234 != 4321 
+
+
 
 n = 1234
 
